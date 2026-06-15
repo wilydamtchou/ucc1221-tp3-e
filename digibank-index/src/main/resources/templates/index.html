@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digi Bank - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            width: 100%;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+
+        .version {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .description {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 30px 0;
+            text-align: justify;
+        }
+
+        .features {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .features h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            padding: 8px 0;
+            color: #555;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .features li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .description h2 {
+            color: #667eea;
+            margin-top: 20px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .description p {
+            margin-bottom: 15px;
+        }
+
+        .section-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .section-box h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .section-box.highlighted {
+            background: linear-gradient(135deg, #f0f4ff 0%, #f8f9ff 100%);
+            border-left-color: #764ba2;
+        }
+
+        .functional-list, .requirements-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .functional-list li, .requirements-list li {
+            padding: 12px 0;
+            color: #555;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .functional-list li:last-child, .requirements-list li:last-child {
+            border-bottom: none;
+        }
+
+        .requirements-list li {
+            font-size: 14px;
+        }
+
+        .about-section {
+            background: #f5f5f5;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-top: 3px solid #667eea;
+        }
+
+        .about-section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .about-section p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .links {
+            margin: 40px 0 0 0;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn-secondary:hover {
+            background: #f5f5f5;
+            transform: translateY(-2px);
+        }
+
+        .api-info {
+            background: #e8f4f8;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            margin: 30px 0;
+            text-align: left;
+            border-radius: 5px;
+        }
+
+        .api-info h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .api-info p {
+            color: #555;
+            font-size: 14px;
+            font-family: 'Courier New', monospace;
+            margin: 5px 0;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            color: #888;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🏦</div>
+        <h1>Digi Bank</h1>
+        <div class="version">Version 1.0 - Workshop 2</div>
+
+        <div class="description">
+            <h2>Overview</h2>
+            <p>
+                <strong>Digi Bank</strong> is a capstone project that implements the central banking system
+                of a new digital bank. This project serves as a shared foundation to progressively build
+                a coherent vision of cloud architecture applied to a real, critical, and scalable system.
+            </p>
+            <p>
+                Digi Bank is a digital bank in its launch phase aiming to offer customers
+                a fully digital banking service with a smooth, secure, and continuously available experience.
+                To achieve this, it must deploy a <strong>Digital Core Banking System</strong> — a centralized
+                platform able to handle essential banking operations.
+            </p>
+        </div>
+
+        <div class="section-box">
+            <h3>Core Functions</h3>
+            <ul class="functional-list">
+                <li><strong>Customer Management</strong>: creating and updating profiles, personal information, status, and history</li>
+                <li><strong>Account Management</strong>: opening, viewing, updating and closing bank accounts</li>
+                <li><strong>Transaction Management</strong>: transfers, deposits, withdrawals, payments and history viewing</li>
+                <li><strong>Credit and Loans</strong>: recording applications, tracking installments and lifecycle management</li>
+                <li><strong>Compliance and Security</strong>: KYC, AML, access control and traceability</li>
+                <li><strong>Open Banking</strong>: controlled exposure via APIs to external partners</li>
+            </ul>
+        </div>
+
+        <div class="section-box highlighted">
+            <h3>Requirements & Constraints</h3>
+            <ul class="requirements-list">
+                <li>📈 <strong>High Availability</strong>: essential functions always accessible</li>
+                <li>🔒 <strong>Strong Security</strong>: security by design, protection of sensitive data</li>
+                <li>⚡ <strong>Scalability</strong>: support for growing numbers of customers and operations</li>
+                <li>🛡️ <strong>Transaction Reliability</strong>: consistency and traceability of critical operations</li>
+                <li>🔄 <strong>Resilience</strong>: limiting the impact of partial failures</li>
+                <li>📋 <strong>Compliance</strong>: meeting regulatory requirements (KYC, AML, GDPR)</li>
+                <li>🔗 <strong>Openness & Integration</strong>: well-controlled APIs for external partners</li>
+            </ul>
+        </div>
+
+        <div class="features">
+            <h3>Modular Architecture (Workshop 2)</h3>
+            <ul>
+                <li>Shared Module: common entities and utilities</li>
+                <li>Customer Module: customer profile management</li>
+                <li>Account Module: bank account management</li>
+                <li>Transaction Module: management of financial operations</li>
+                <li>Compliance Module: checks and regulatory compliance</li>
+                <li>Index Module: homepage and documentation</li>
+            </ul>
+        </div>
+
+        <div class="api-info">
+            <h4>📡 REST API Access</h4>
+            <p><strong>Base URL:</strong> http://localhost:8080/digibank-app/api/</p>
+            <p><strong>Available endpoints:</strong></p>
+            <p>• GET /api/index - General information</p>
+            <p>• POST /api/customers - Create a customer</p>
+            <p>• GET /api/customers - List customers</p>
+            <p>• POST /api/accounts - Create an account</p>
+            <p>• GET /api/accounts - List accounts</p>
+            <p>• POST /api/transactions - Create a transaction</p>
+            <p>• GET /api/transactions - List transactions</p>
+            <p>• GET /api/compliance/validate/{amount} - Validate an amount</p>
+        </div>
+
+        <div class="links">
+            <a href="http://localhost:8080/digibank-app/api/" class="btn btn-primary">📡 REST API</a>
+            <a href="/docs" class="btn btn-secondary">📚 Documentation</a>
+        </div>
+
+        <div class="about-section">
+            <h3>Capstone Project</h3>
+            <p>
+                Digi Bank is an educational project on cloud architecture applied to a real banking system.
+                It covers progressive learning of monolithic architecture, microservices,
+                high availability, resilience, scalability and security.
+            </p>
+            <p>
+                <strong>Course Instructor:</strong> Eng. Willy Damtchou<br>
+                <strong>Degree:</strong> Professional Degree in Cloud Computing - UDM<br>
+                <strong>Period:</strong> June 2026
+            </p>
+        </div>
+
+        <footer>
+            <p><strong>Digi Bank - Digital Core Banking System</strong></p>
+            <p>Practical Work - Capstone Project</p>
+            <p>Professional Degree in Cloud Computing - University of the Mountains</p>
+            <p>Instructor: Eng. Willy Damtchou | June 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
